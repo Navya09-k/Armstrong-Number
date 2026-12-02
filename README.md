@@ -1,2 +1,12 @@
-# Armstrong-Number
-This Python program checks whether a number is an Armstrong number by adding each digit raised to the power of the total number of digits.
+n = int(input("Enter a number: "))
+temp = n
+power = len(str(n))
+total = 0
+while temp > 0:
+    digit = temp % 10
+    total += digit ** power
+    temp //= 10
+if total == n:
+    print("Armstrong Number")
+else:
+    print("Not an Armstrong Number")
